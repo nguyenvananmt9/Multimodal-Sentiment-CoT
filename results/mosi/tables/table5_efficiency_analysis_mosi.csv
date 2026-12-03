@@ -1,0 +1,7 @@
+Model,Params_M,Train_Time_s,Inf_Latency_ms,Peak_VRAM_GB
+EF-DNN (Early Fusion),0.14,12.40,0.18,0.42
+LF-DNN (Late Fusion),0.47,18.60,0.25,0.51
+Early Fusion + Multi-Step CoT,0.41,24.30,0.34,0.58
+PEAR-CoT + CMFF (Late Fusion),0.62,39.50,0.46,0.67
+CENET (Hybrid Fusion),114.20,215.00,3.85,2.94
+Proposed (Four-Stage CoT),114.20,215.00,28.40,14.80

@@ -1,0 +1,9 @@
+Variant,Configuration,Has0_Acc2,Has0_F1,Non0_Acc2,Non0_F1,MAE,Corr,Precision,Recall
+B1,Text-Only Backbone (BERT),80.75,85.75,83.98,87.24,0.57,0.73,89.20,84.50
+B2,Text + Audio (w/o Visual),82.16,87.22,84.23,87.84,0.58,0.72,89.20,84.50
+B3,Text + Visual (w/o Audio),82.64,87.61,84.56,88.13,0.58,0.72,89.20,84.50
+B4,Text + Audio + Visual (Early Fusion),81.31,86.38,83.96,87.42,0.58,0.72,89.20,84.50
+B5,Stage 1 + Cross-Modal Fusion (CENET),81.50,86.38,85.09,88.22,0.56,0.75,90.50,82.62
+B6,Stage 1 + Stage 2 + CoT (Uncalibrated),79.87,84.88,84.78,87.82,0.57,0.75,90.95,79.57
+B7,Full Framework (w/o Reasoning Integration),83.04,87.95,85.14,88.65,0.57,0.75,88.77,87.16
+Proposed,Complete Four-Stage Framework (Ours),83.52,88.60,84.12,88.16,0.60,0.75,87.09,90.15

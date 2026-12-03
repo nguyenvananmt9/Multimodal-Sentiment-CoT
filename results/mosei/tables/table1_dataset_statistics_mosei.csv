@@ -1,0 +1,4 @@
+Split,Samples,Text_Dim,Audio_Dim,Vision_Dim
+Train,16326,768,74,35
+Valid,1871,768,74,35
+Test,4659,768,74,35
