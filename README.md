@@ -37,7 +37,7 @@ Multimodal-Sentiment-CoT/
 
 ## Experimental Results
 
-### 1. CMU-MOSI (Unaligned Test Set)
+### 1. Main Results on CMU-MOSI (Unaligned Test Set)
 
 | Category | Model | Has0 Acc-2 | Has0 F1 | Non0 Acc-2 | Non0 F1 | Precision | Recall | MAE ↓ | Corr ↑ |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -50,7 +50,7 @@ Multimodal-Sentiment-CoT/
 | Advanced Fusion | `CENET` (Hybrid Fusion) | 82.51 | 79.73 | 84.30 | 81.24 | 82.81 | 76.87 | 0.74 | 0.78 |
 | **Proposed Framework** | **Proposed (Four-Stage CoT)** | **87.03** | **84.08** | **89.33** | **86.49** | **93.25** | **76.55** | **0.66** | **0.84** |
 
-### 2. CMU-MOSEI (Unaligned Test Set)
+### 2. Main Results on CMU-MOSEI (Unaligned Test Set)
 
 | Category | Model | Has0 Acc-2 | Has0 F1 | Non0 Acc-2 | Non0 F1 | Precision | Recall | MAE ↓ | Corr ↑ |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -63,23 +63,31 @@ Multimodal-Sentiment-CoT/
 | Advanced Fusion | `CENET` (Hybrid Fusion) | 81.35 | 86.25 | 85.09 | 88.21 | 90.53 | 82.35 | 0.56 | 0.75 |
 | **Proposed Framework** | **Proposed (Four-Stage CoT)** | **83.71** | **88.78** | **85.09** | **88.21** | **86.89** | **90.75** | **0.56** | **0.75** |
 
-> Additional tables (Ablation, Robustness, Efficiency, Case Studies) are stored in [`results/result-stat.md`](results/result-stat.md), [`results/mosi/tables/`](results/mosi/tables/), and [`results/mosei/tables/`](results/mosei/tables/).
+### 3. Ablation Studies (CMU-MOSI)
 
----
+| Configuration | Has0 Acc-2 | Has0 F1 | Non0 Acc-2 | Non0 F1 | MAE ↓ | Corr ↑ |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| B1: Text Only | 78.43 | 75.82 | 79.73 | 76.54 | 0.90 | 0.70 |
+| B2: Text + Audio | 78.57 | 76.63 | 79.42 | 76.76 | 0.94 | 0.69 |
+| B3: Text + Vision | 80.61 | 76.95 | 82.01 | 77.82 | 0.86 | 0.70 |
+| B4: Early Fusion (Text + Audio + Vision) | 79.01 | 75.59 | 80.03 | 75.87 | 0.89 | 0.69 |
+| B5: Stage 1 + Cross-Modal Fusion (CENET) | 82.51 | 79.73 | 84.30 | 81.24 | 0.74 | 0.78 |
+| B6: Stage 1 + Stage 2 + CoT (Direct Stage 3 Output) | 86.88 | 83.87 | 88.87 | 85.66 | 0.74 | 0.82 |
+| B7: Full Framework w/o Reasoning Integration | 81.34 | 79.15 | 82.77 | 80.14 | 0.77 | 0.78 |
+| **Proposed: Complete Four-Stage Framework** | **87.03** | **84.08** | **89.33** | **86.49** | **0.66** | **0.84** |
 
-## Visual Analysis
+### 4. Robustness Analysis (CMU-MOSI)
 
-### CMU-MOSI Performance
-<p align="center">
-  <img src="results/mosi/figures/acc2_comparison_mosi.png" width="48%" />
-  <img src="results/mosi/figures/f1_comparison_mosi.png" width="48%" />
-</p>
+| Condition | CENET Has0 Acc | Ours Has0 Acc | Gain (Has0) | CENET Non0 Acc | Ours Non0 Acc | CENET MAE ↓ | Ours MAE ↓ |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1. Clean Test Set (Standard) | 82.51 | **87.03** | **+4.52** | 84.30 | **89.33** | 0.74 | **0.66** |
+| 2. Noisy Audio (Gaussian SNR ~10dB) | 80.32 | **86.88** | **+6.56** | 82.01 | **89.18** | 0.84 | **0.68** |
+| 3. Visual Occlusion (50% Frame Mask) | 81.49 | **87.03** | **+5.54** | 83.23 | **89.33** | 0.79 | **0.67** |
+| 4. Missing Audio Modality (Audio = 0) | 80.90 | **86.88** | **+5.98** | 82.62 | **89.18** | 0.79 | **0.66** |
+| 5. Missing Visual Modality (Vision = 0) | 80.61 | **86.88** | **+6.27** | 82.32 | **89.33** | 0.79 | **0.66** |
+| 6. Cross-Modal Conflict Subset | 45.70 | **66.23** | **+20.53** | 45.07 | **68.31** | 1.44 | **1.10** |
 
-### CMU-MOSEI Performance
-<p align="center">
-  <img src="results/mosei/figures/acc2_comparison_mosei.png" width="48%" />
-  <img src="results/mosei/figures/f1_comparison_mosei.png" width="48%" />
-</p>
+> Additional tables for CMU-MOSEI (Ablation, Robustness, Efficiency, Case Studies) and high-resolution figures are available in [`results/result-stat.md`](results/result-stat.md), [`results/mosi/tables/`](results/mosi/tables/), and [`results/mosei/tables/`](results/mosei/tables/).
 
 ---
 
