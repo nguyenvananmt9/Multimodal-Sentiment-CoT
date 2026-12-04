@@ -1,8 +1,0 @@
-Model,Parameters (M),Training Time,Inference Latency (ms/sample),Peak VRAM (GB),Additional CoT Overhead
-EF-DNN (Early Fusion),0.14,34.0 s,0.15,0.42,None (0% CoT)
-LF-DNN (Late Fusion),0.22,27.1 s,0.18,0.45,None (0% CoT)
-Early Fusion + Multi-Step CoT,0.41,64.5 s,0.15,0.58,Lightweight GRU Reasoning
-PEAR-CoT + CMFF (Late Fusion),0.73,57.9 s,0.21,0.64,Lightweight Latent Reasoning
-CENET (Hybrid Fusion),115.57,503.6 s,4.30,0.87,Baseline Backbone (0% CoT)
-Qwen2.5-7B (Text-Only CoT),7615.62,Zero-shot (No Train),112.59,5.45,Full LLM Inference (100% CoT)
-Proposed (Four-Stage CoT),115.57 + 7615.62 (4-bit),505.2 s,62.39,5.34,Adaptive Routing (32.99% CoT)

@@ -1,8 +1,0 @@
-Scenario,Samples,CENET_Acc2,Proposed_Acc2,Acc2_Gain,CENET_F1,Proposed_F1,CENET_MAE,Proposed_MAE
-Clean Multimodal Input,4659,81.35,83.71,2.36,86.25,88.78,0.56,0.56
-Noisy Text (25% ASR Token Mask),4659,80.47,79.20,-1.27,86.20,86.98,0.66,0.66
-Noisy Acoustic Signals (SNR-L),4659,81.46,83.73,2.27,86.33,88.80,0.56,0.56
-Partially Occluded Vision (50%),4659,81.46,83.64,2.18,86.35,88.75,0.56,0.56
-Missing Audio Modality,4659,81.48,83.69,2.21,86.34,88.75,0.56,0.56
-Missing Visual Modality,4659,81.41,83.62,2.21,86.33,88.72,0.56,0.56
-Cross-Modal Conflict Subset,1605,68.97,73.83,4.86,77.18,83.37,0.52,0.52
