@@ -1,7 +1,0 @@
-Method,Has0_Acc2,Has0_F1,Has0_Prec,Has0_Rec,Non0_Acc2,Non0_F1,Non0_Prec,Non0_Rec,MAE,Corr
-Early Fusion (EF-DNN),100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0
-Early Fusion + Multi-Step CoT,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0
-Late Fusion (LF-DNN),100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0
-Late Fusion + PEAR-CoT + CMFF,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0
-Hybrid Fusion (CENET),100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0
-Hybrid CENET + Contrastive CoT (Ours),100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,1.0

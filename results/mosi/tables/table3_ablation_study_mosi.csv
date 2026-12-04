@@ -1,9 +1,0 @@
-Configuration,Has0_Acc2,Has0_F1,Non0_Acc2,Non0_F1,MAE,Corr
-B1: Text Only,78.43,75.82,79.73,76.54,0.90,0.70
-B2: Text + Audio,78.57,76.63,79.42,76.76,0.94,0.69
-B3: Text + Vision,80.61,76.95,82.01,77.82,0.86,0.70
-B4: Early Fusion (Text + Audio + Vision),79.01,75.59,80.03,75.87,0.89,0.69
-B5: Stage 1 + Cross-Modal Fusion (CENET),82.51,79.73,84.30,81.24,0.74,0.78
-B6: Stage 1 + Stage 2 + CoT (Direct Stage 3 Output),86.88,83.87,88.87,85.66,0.74,0.82
-B7: Full Framework w/o Reasoning Integration,81.34,79.15,82.77,80.14,0.77,0.78
-Proposed: Complete Four-Stage Framework,87.03,84.08,89.33,86.49,0.66,0.84

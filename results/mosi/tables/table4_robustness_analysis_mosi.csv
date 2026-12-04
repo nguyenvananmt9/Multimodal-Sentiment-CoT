@@ -1,7 +1,0 @@
-Condition,CENET_Has0_Acc,Ours_Has0_Acc,Gain_Has0,CENET_Non0_Acc,Ours_Non0_Acc,CENET_MAE,Ours_MAE
-1. Clean Test Set (Standard),82.51,87.03,4.52,84.30,89.33,0.74,0.66
-2. Noisy Audio (Gaussian SNR ~10dB),80.32,86.88,6.56,82.01,89.18,0.84,0.68
-3. Visual Occlusion (50% Frame Mask),81.49,87.03,5.54,83.23,89.33,0.79,0.67
-4. Missing Audio Modality (Audio = 0),80.90,86.88,5.98,82.62,89.18,0.79,0.66
-5. Missing Visual Modality (Vision = 0),80.61,86.88,6.27,82.32,89.33,0.79,0.66
-6. Cross-Modal Conflict Subset,45.70,66.23,20.53,45.07,68.31,1.44,1.10

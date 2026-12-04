@@ -1,4 +1,0 @@
-Dataset,Split,Samples,Text_Dim,Audio_Dim,Vision_Dim
-CMU-MOSI,Train,1284,768,5,20
-CMU-MOSI,Valid,229,768,5,20
-CMU-MOSI,Test,686,768,5,20

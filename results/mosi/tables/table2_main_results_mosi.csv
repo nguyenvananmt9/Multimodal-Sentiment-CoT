@@ -1,9 +1,0 @@
-Category,Model,Has0_Acc2,Has0_F1,Non0_Acc2,Non0_F1,Precision,Recall,MAE,Corr
-Text-based Methods,BERT (Text-Only),78.43,75.82,79.73,76.54,76.07,75.57,0.90,0.70
-Reasoning-enhanced Methods,Qwen2.5-7B (Text-Only CoT),86.88,83.87,88.87,85.66,93.23,76.22,0.74,0.82
-Conventional Fusion,EF-DNN (Early Fusion),79.01,75.59,80.03,75.87,78.80,72.64,0.89,0.69
-Conventional Fusion,LF-DNN (Late Fusion),77.26,73.47,78.66,74.26,76.87,70.36,0.96,0.65
-Reasoning-enhanced Methods,Early Fusion + Multi-Step CoT,79.74,75.83,81.55,77.30,81.34,71.01,0.90,0.68
-Reasoning-enhanced Methods,PEAR-CoT + CMFF (Late Fusion),79.88,74.91,82.01,76.86,84.77,67.10,0.93,0.69
-Advanced Multimodal Fusion,CENET (Hybrid Fusion),82.51,79.73,84.30,81.24,82.81,76.87,0.74,0.78
-Proposed Framework,Proposed (Four-Stage CoT),87.03,84.08,89.33,86.49,93.25,76.55,0.66,0.84
