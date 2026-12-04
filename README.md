@@ -1,9 +1,10 @@
 # Multimodal Sentiment Analysis with Contrastive Chain-of-Thought Reasoning
 
+[![Conference](https://shields.io)](#)
 [![Python 3.10+](https://shields.io)](https://python.org)
 [![PyTorch](https://shields.io)](https://pytorch.org)
-[![LLM](https://shields.io)](https://huggingface.co)
-[![Datasets](https://shields.io)](#experimental-results)
+[![License: MIT](https://shields.io)](LICENSE)
+
 
 Official modular implementation comparing 8 multimodal sentiment models across **CMU-MOSI** and **CMU-MOSEI**.
 
