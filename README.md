@@ -22,7 +22,7 @@ If you find this code or our paper useful in your research, please cite:
 ```bibtex
 @misc{Nguyen2026MultimodalCoT,
   title={Multimodal Sentiment Analysis through Textual and Non-Verbal Information Fusion with Chain-of-Thought Reasoning},
-  author={Nguyen, Van-An and Le, Quang-Hung},
+  author={Nguyen, Van-An},
   year={2026},
   url={https://github.com}
 }
