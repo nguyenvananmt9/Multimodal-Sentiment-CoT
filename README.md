@@ -1,8 +1,6 @@
 # Four-Stage Contrastive CoT Reasoning
 
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![License](https://shields.io)
+**`Python 3.10+`** • **`PyTorch 2.1+`** • **`License: MIT`**
 
 ## Abstract
 
