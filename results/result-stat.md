@@ -11,7 +11,18 @@
 | Hybrid CENET | 82.51 | 79.73 | 84.30 | 81.24 | 0.7415 | 0.7813 | Unaligned |
 | **Hybrid CENET + CoT (Ours)** | **87.03** | **84.08** | **89.33** | **86.49** | **0.6614** | **0.8413** | **Unaligned** |
 
-## 2. Qualitative Case Studies (CMU-MOSI)
+## 2. Main Results on CMU-MOSEI (Test Set)
+
+| Model | Has0_acc_2 | Has0_F1 | Non0_acc_2 | Non0_F1 | MAE | Corr | Data Setting |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Early Fusion (EF-DNN) | 81.24 | 86.22 | 84.65 | 87.89 | 0.5780 | 0.7195 | Unaligned |
+| Early Fusion + CoT | 83.00 | 87.80 | 85.28 | 88.62 | 0.5507 | 0.7502 | Unaligned |
+| Late Fusion (LF-DNN) | 78.24 | 83.77 | 83.08 | 86.62 | 0.5758 | 0.7187 | Unaligned |
+| Late Fusion + CoT | 83.49 | 88.49 | 84.31 | 88.20 | 0.5631 | 0.7522 | Unaligned |
+| Hybrid CENET | 82.91 | 87.81 | 85.28 | 88.71 | 0.5344 | 0.7696 | Unaligned |
+| **Hybrid CENET + CoT (Ours)** | **84.07** | **88.95** | **84.95** | **88.74** | **0.5574** | **0.7705** | **Unaligned** |
+
+## 3. Qualitative Case Studies (CMU-MOSI)
 
 | Category | Sample ID | Text Utterance | CENET Raw | Qwen CoT Score | Final Pred | Ground Truth |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
