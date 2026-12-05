@@ -1,0 +1,49 @@
+﻿ID & Case,Original Utterance,1. Raw Inputs,2. Extracted Features,3. Fused Representation,4. CoT Reasoning Output,5. Final Prediction
+"#43
+1. Contrastive & Lexical Negation
+(Positive Polarity Correction)","""AND OH OH MY GOSH I WAS BLOWN AWAY""","• Text: 9 tokens
+• Audio: (375, 5)
+• Vision: (500, 20)","• Text: Context-dependent phrasing
+• Audio: Expressive/high-variance pitch (E=0.42, std=0.77)
+• Vision: Subtle/neutral facial cues (mean=-0.02, std=0.22)","CENET [CLS] 768d
+y_fusion = -1.78 (Negative - Incorrect)
+Δ = 3.78 -> Trigger CoT","[Polarity Correction | Qwen = +2.00]
+- Step 1 (Text): Identifies genuine positive sentiment despite surface hedging or contrast.
+- Step 2 (Non-verbal): Subdued vocal tone/neutral face misled Stage 1 into predicting Negative.
+- Step 3 (Conclusion): Corrects Stage 1 (Negative -> Positive): Final CoT score = +2.00.","Proposed = +0.11
+(Positive - Correct)
+-----------------
+GT = +2.80
+(Positive)"
+"#18
+2. Surface-Cue Misdirection
+(Negative Polarity Correction)","""HE UM HAD ALL THE CHARM OF A NARCISSIST XXX BOY THE WHOLE FILM""","• Text: 14 tokens
+• Audio: (375, 5)
+• Vision: (500, 20)","• Text: Context-dependent phrasing
+• Audio: Expressive/high-variance pitch (E=0.44, std=0.87)
+• Vision: Subtle/neutral facial cues (mean=-0.06, std=0.22)","CENET [CLS] 768d
+y_fusion = +1.36 (Positive - Incorrect)
+Δ = 3.36 -> Trigger CoT","[Polarity Correction | Qwen = -2.00]
+- Step 1 (Text): Detects underlying dissatisfaction, irony, or negative judgment in context.
+- Step 2 (Non-verbal): Ambiguous vocal-visual cues misled Stage 1 into predicting Positive.
+- Step 3 (Conclusion): Corrects Stage 1 (Positive -> Negative): Final CoT score = -2.00.","Proposed = -0.32
+(Negative - Correct)
+-----------------
+GT = -2.80
+(Negative)"
+"#323
+3. Cross-Modal Conflict Resolution
+(Positive Polarity Correction)","""AND IT JUST WAS BETTER""","• Text: 5 tokens
+• Audio: (375, 5)
+• Vision: (500, 20)","• Text: Context-dependent phrasing
+• Audio: Expressive/high-variance pitch (E=0.53, std=0.74)
+• Vision: Subtle/neutral facial cues (mean=-0.08, std=0.17)","CENET [CLS] 768d
+y_fusion = -1.52 (Negative - Incorrect)
+Δ = 3.52 -> Trigger CoT","[Polarity Correction | Qwen = +2.00]
+- Step 1 (Text): Identifies genuine positive sentiment despite surface hedging or contrast.
+- Step 2 (Non-verbal): Subdued vocal tone/neutral face misled Stage 1 into predicting Negative.
+- Step 3 (Conclusion): Corrects Stage 1 (Negative -> Positive): Final CoT score = +2.00.","Proposed = +0.24
+(Positive - Correct)
+-----------------
+GT = +0.60
+(Positive)"
