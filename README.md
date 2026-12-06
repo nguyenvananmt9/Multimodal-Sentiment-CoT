@@ -24,6 +24,6 @@ If you find this code or our paper useful in your research, please cite:
   title={Multimodal Sentiment Analysis through Textual and Non-Verbal Information Fusion with Chain-of-Thought Reasoning},
   author={Nguyen, Van-An},
   year={2026},
-  url={https://github.com}
+  url={[https://github.com](https://github.com/nguyenvananmt9/Multimodal-Sentiment-CoT)}
 }
 ```
